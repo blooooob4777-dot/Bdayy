@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 18th ANNABANANA 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', cursive;
+      background: linear-gradient(135deg, #ffd6e8, #fff1c1);
+      color: #333;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    .countdown {
+      font-size: 1.5em;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 900px;
+      margin: 20px auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      text-align: left;
+      white-space: pre-wrap;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 1.2em;
+    }
+    audio {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎉 HAPPY 18TH BIRTHDAY ANNABANANA 🎉</h1>
+<p>(Yes. LEGAL. Scary.) 😈🍌</p>
+
+<div class="countdown" id="countdown">Loading countdown...</div>
+
+<audio controls autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+<p style="font-size:0.9em;">(You can change the music later 👀)</p>
+
+<div class="card">
+HAAAPPPPPPYYYYYYYYYYY 18TH BIRTTHAAAAYY SILLYBILLYMOOBIEDOOOBIE WEIRDO BABY U FINALLY LEGAL and now I can kidnap u 😈acc no cuz that's still illigal BUT IF U GIVE CONSENT THEN IGGG cuz nomore minor and uh nonminor or adult acc BUT THIS YEAAAAAAAARRRR BEEEN LIL WERIRDD
+Like there was a period when I was just sadsad all the time like weirdo feeling cuz of old bad stuff Nd couldn't think of anything else BUT THEN IT DISAPPEARED ALL GOOOD GONR NOW obv not gone completely but it's wayayayy better like I thought about it twice for like 3m then forgot about it again so yoykyky BUT IDEK WHY IM TALKING ABOUT MABE CUZ U HELPEDDDD ME FEE BETTER EVVERRRY TIME AND DIDN'T JS BE LIKE 😒😒stoppit it's old SO YKYKYK TYTYYY FOR THAT BUT HOPEFULLY IT'S BEEN LIL BETTER ND HAPPY FOR U BUT I HOPE THE FUTURE IS EVEN BETTER and I feel selfish bringing myself in it like not in Ur future but eveuthing I think of like a better future where we both happy BUT ITS NOT ALL JS MRMEME HOPEFULLY ITS ALL BETTER ND HAPPY FOR UR OWN THINGS TOO YKYK personal stuff with mom wyaatt nan cousinss maybe daddad even tho u both don't rlly talk much but ykykt still Ur dad who's out there ND W TITAAN TOO MAYBR HE NOMORE MONKEY WEIRDO EVIL NOW 😡😡 BUT I WISH I COULD DO MORE THAN JS WORDS BUT CAAAANNNNTT CUZ U SOSOSOSS FAR 😩 but one daaayayyy when we together we can do smsm stuff like eat cake together ME EAT 2 THO 🤤🤤🤤🤤 IF YKKYKKKKK MUAHHAAHHAHAA 😈😈 BUT DHSH OTHER THAN THAT NORMAL HAPPY STUFF TOO LIKE GO OIT FOR A WALK LIL PICNICS ND SPEND HAPPY TIME TOGETHER BUT I LOVVEVEVEVEVEVEVEVEVVEVEVEVEVEVEVEVEEEVEVEVRVVRRVVRVEEVVEVEVEVEVEVEEEVEVEVVEVEVEEEEEVEVEEVEVEVVVEVVEVEVEVEVEVEVEVEVEVEVEVEVVEVEVEVEVEVEVEVEVEVEVEVEVVEE MORE THAN ANYTHING 😘💋❤️
+</div>
+
+<footer>
+Forever yours,<br>
+<strong>Muzza 💖</strong>
+</footer>
+
+<script>
+  // Set birthday time (Italy time)
+  const birthday = new Date();
+  birthday.setHours(24, 0, 0, 0); // midnight
+
+  function updateCountdown() {
+    const now = new Date();
+    const diff = birthday - now;
+
+    if (diff <= 0) {
+      document.getElementById("countdown").innerHTML = "🎂 IT'S HER BIRTHDAY 🎂";
+      return;
+    }
+
+    const hours = Math.floor(diff / (1000 * 60 * 60));
+    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+    document.getElementById("countdown").innerHTML =
+      `⏳ ${hours}h ${minutes}m ${seconds}s until 18 💖`;
+  }
+
+  setInterval(updateCountdown, 1000);
+  updateCountdown();
+</script>
+
+</body>
+</html>
